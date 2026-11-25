@@ -1,7 +1,37 @@
 {
   "type": "news_collection",
-  "generated_at": "2026-11-13",
+  "generated_at": "2026-11-25",
   "items": [
+    {
+      "id": "steam-1849827110445587",
+      "slug": "news/windrose-at-the-2026-steam-awards",
+      "name": "Windrose at the 2026 Steam Awards",
+      "title": "Windrose at the 2026 Steam Awards",
+      "status": "published",
+      "confidence": "official",
+      "last_verified": "2026-11-25",
+      "category": "media",
+      "author": "Bambino",
+      "date": "2026-11-24",
+      "has_detail_page": true,
+      "summary": "Ahoy, mateys!Have you ever set sail for one last island, spotted a ship on the horizon, and thought, “We’ve got time for that”? By the time you make it back to port, it’s 2 a.m. and you still haven’t done the one thing you logged in for.If that sounds like a night you’ve spent in Windrose, we’d love your nomination for Just Five More Minutes at the 2026 Steam Awards. And if another category feels like a good fit, you can nominate Windrose there too!Nominations are open on Steam until November...",
+      "content": "<p>Ahoy, mateys!Have you ever set sail for one last island, spotted a ship on the horizon, and thought, “We’ve got time for that”? By the time you make it back to port, it’s 2 a.m. and you still haven’t done the one thing you logged in for.If that sounds like a night you’ve spent in Windrose, we’d love your nomination for <strong>Just Five More Minutes</strong> at the 2026 Steam Awards. And if another category feels like a good fit, you can nominate Windrose there too!Nominations are open on Steam until November 30 at 10 a.m. PST / 2 p.m. AST / 6 p.m. GMT. Thanks for sailing with us, Captains!<em>P.S. Our next Ashlands devblog is coming soon!</em></p>",
+      "guide_impact": "",
+      "tags": [
+        "media"
+      ],
+      "related_pages": [],
+      "source": "steam_official",
+      "source_feed": "Community Announcements",
+      "sources": [
+        {
+          "title": "Steam Community Announcements",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110445587",
+          "type": "official"
+        }
+      ],
+      "notes": "Auto-fetched from Steam News API (feed: Community Announcements)"
+    },
     {
       "id": "steam-1849192144183092",
       "slug": "news/voyage-to-ashlands-building-decorating",
