@@ -1,7 +1,37 @@
 {
   "type": "news_collection",
-  "generated_at": "2026-11-28",
+  "generated_at": "2026-12-24",
   "items": [
+    {
+      "id": "steam-1852363463755449",
+      "slug": "news/voyage-to-ashlands-how-the-new-biome-is-taking-shape",
+      "name": "Voyage to Ashlands: How the New Biome Is Taking Shape",
+      "title": "Voyage to Ashlands: How the New Biome Is Taking Shape",
+      "status": "published",
+      "confidence": "official",
+      "last_verified": "2026-12-24",
+      "category": "media",
+      "author": "Bambino",
+      "date": "2026-12-23",
+      "has_detail_page": true,
+      "summary": "Ahoy, captains!We know many of you are eager to set sail again, so we thought we’d share a little update on how things are going with Ashlands.We had a playable prototype of the new biome up and running quite some time ago, and we were eager to get it into your hands as soon as possible. Then we sat down to play it ourselves.So, what was it like to play the first version of the new biome? Honestly, it was a bit boring. Sailing up to a volcanic island felt like the start of a new adventure. Once...",
+      "content": "<p>Ahoy, captains![p align=\"justify\"]We know many of you are eager to set sail again, so we thought we’d share a little update on how things are going with Ashlands.[p align=\"justify\"]We had a playable prototype of the new biome up and running quite some time ago, and we were eager to get it into your hands as soon as possible. Then we sat down to play it ourselves.[p align=\"justify\"]So, what was it like to play the first version of the new biome? Honestly, it was a bit <em>boring</em>. Sailing up to a volcanic island felt like the start of a new adventure. Once we stepped ashore, though, we fell straight back into our usual routine. And after a few hours of exploring vast stretches of volcanic wasteland, we found ourselves missing just about every color other than gray.[p align=\"justify\"]We’ve since reworked much of the biome, from its scenery and the layout of the islands to the way you travel, gather resources, and uncover the history of these lands. We want even the most seasoned captains among you to have a few things to figure out when you first arrive in the Ashlands.[p align=\"justify\"]We’re much happier with how the biome is shaping up now. There’s still some work ahead of us to bring everything together and give it the polish it deserves. <strong>We’re still aiming to release Ashlands this winter</strong>, and we hope you’ll bear with us a little longer while we get it right. [p align=\"justify\"]In the meantime, we’d like to share a few sneak peeks at what awaits you in the Ashlands.<br>[img src=\"{STEAM_CLAN_IMAGE}/45546879/2b7a533ea999d6e85c40981b00e554dbbe81cf27.jpg\"][p align=\"justify\"][img src=\"{STEAM_CLAN_IMAGE}/45546879/bc5ea5656c9937360e69f2f03917b660e2ad4e09.jpg\"][p align=\"justify\"][img src=\"{STEAM_CLAN_IMAGE}/45546879/c821dd583190c74307fd81a17b1ba7b20bd65be9.png\"][p align=\"justify\"][img src=\"{STEAM_CLAN_IMAGE}/45546879/62565e1d7c0561dbac2e3fe01443b55ee8a4c0dc.png\"][p align=\"justify\"][img src=\"{STEAM_CLAN_IMAGE}/45546879/dfac32ba9051eb9200d589f319848b7cef3c8e32.png\"][p align=\"justify\"][img src=\"{STEAM_CLAN_IMAGE}/45546879/f49a16869793385eb47fd5cb5eae9cf12d13c52d.png\"][p align=\"justify\"][img src=\"{STEAM_CLAN_IMAGE}/45546879/3c50bc02ebb479eb1d9cfce2517714c7d0e65758.png\"][p align=\"justify\"][img src=\"{STEAM_CLAN_IMAGE}/45546879/ce83234acfb471f2d8fcd20c4ee6c07f30ab62be.jpg\"][p align=\"justify\"][img src=\"{STEAM_CLAN_IMAGE}/45546879/a197852cfa23b03d2844d1c7e7bc5d863dc2ec61.png\"][p align=\"justify\"][img src=\"{STEAM_CLAN_IMAGE}/45546879/48ee5025aa35d6c533650b29c9c00c705f6f1acf.png\"][p align=\"justify\"][img src=\"{STEAM_CLAN_IMAGE}/45546879/92ddde1163b4d578ea89175ff725783056da983f.jpg\"][p align=\"justify\"][img src=\"{STEAM_CLAN_IMAGE}/45546879/bccdbdd3efd2133cccea83dbf0ec9611d3b3800c.jpg\"][p align=\"justify\"][img src=\"{STEAM_CLAN_IMAGE}/45546879/fbb7069b7e47699d925ef9077cb92765c45138be.png\"][p align=\"justify\"][img src=\"{STEAM_CLAN_IMAGE}/45546879/e7d0de4b055489f6e3a72f6c7b8d3744e29559a2.png\"][p align=\"justify\"][img src=\"{STEAM_CLAN_IMAGE}/45546879/590f89bac84b912cad9d4974b52da53fcc35891c.jpg\"]Thank you for your patience and for all the support you’ve shown us along the way.[p align=\"justify\"]<em>Kraken Express</em></p>",
+      "guide_impact": "",
+      "tags": [
+        "media"
+      ],
+      "related_pages": [],
+      "source": "steam_official",
+      "source_feed": "Community Announcements",
+      "sources": [
+        {
+          "title": "Steam Community Announcements",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463755449",
+          "type": "official"
+        }
+      ],
+      "notes": "Auto-fetched from Steam News API (feed: Community Announcements)"
+    },
     {
       "id": "steam-1850460852989713",
       "slug": "news/voyage-to-ashlands-meet-the-locals",
